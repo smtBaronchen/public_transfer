@@ -1,0 +1,36 @@
+
+## Handle quick fix preparation.
+
+Analysis exists project 
+
+* List modules in from exist code , Describe what is use for.
+* List each modules relate script file name. jsp , java etc.
+* For each script file name under modules if it under speciy servlet then mark the servlet name
+
+## Qucik fix preparation
+
+Target : make JSP application run in Chrome / Edge / Firefox with no new system component and no redesign.
+Please apply following instructions.
+
+* Modify code as less as possible.
+* Verify page disply correctly in Chrome 
+* Mark down script file and code change into two part  as-is , to-be 
+* Mark down in readme for each change for specify code script
+
+* Apply as following Mark down template 
+  ## Script Name 
+  ***
+  - [] Business module 
+  - [] Servlet used
+  - [] Script Change 
+    '''script
+    --- AS IS
+
+    --- TO BE
+    '''
+
+## Test plan 
+Suggest test plan and flow from login module to each code changed module(page).Highlight check point for each test case.
+
+
+## Copy whole project code to mps_quick_fix and apply the code change implementation refer to quick fix instructions. Don't change any original  code
